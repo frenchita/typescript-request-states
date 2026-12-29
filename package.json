@@ -1,0 +1,15 @@
+{
+  "name": "typescript-request-states",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/demo.js",
+    "check:missing": "tsc --strict --noEmit fixtures/missing-case.ts"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
